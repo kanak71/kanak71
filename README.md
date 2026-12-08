@@ -1,7 +1,7 @@
 ### Hi, I'm Nakyung 👋
-- Computer Engineering graduate with a background in networking
-- Interested in Linux, networking, and system operations 🌱
+- Computer Engineering graduate
 - Completed a Java backend bootcamp
+- Interested in Linux, networking, and system operations 🌱
 
 ---
 
