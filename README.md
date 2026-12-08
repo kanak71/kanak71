@@ -5,9 +5,9 @@
 
 ---
 
-## 🌐 Systems & Networking
+## Systems & Networking
 
-### Academic Labs
+### 💻 Academic Labs
 
 - TCP/IP · DNS · HTTP · ARP · ICMP
 
@@ -16,11 +16,13 @@
 - TCP Socket Programming
 
 
-### Tools
+### 🔧 Tools
 
 Cisco Packet Tracer · Wireshark · VMware
 
 ---
+
+## Development
 
 ### 💻 Languages & Frameworks
 
